@@ -720,3 +720,9 @@ textarea { resize: vertical; min-height: 120px; }
 .essay-body p { margin: 0 0 1.2em; }
 .essay-body ul { margin: 0 0 1.4em 1.2em; padding: 0; }
 .essay-body li { margin-bottom: 0.5em; }
+
+.request-form { display: grid; gap: 10px; margin-top: 14px; }
+.request-form input[type="text"], .request-form input[type="email"] { padding: 11px 14px; border: 1px solid var(--line, #d8dce6); border-radius: 8px; font: inherit; width: 100%; box-sizing: border-box; }
+.request-form .btn { justify-self: start; }
+
+.hero-ctas .request-form { flex: 1 1 240px; max-width: 280px; margin-top: 0; }
