@@ -1,8 +1,4 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false,
-  "redirects": [
-    { "source": "/writing", "destination": "/", "permanent": false },
-    { "source": "/essays/:slug", "destination": "/", "permanent": false }
-  ]
+  "trailingSlash": false
 }
