@@ -715,3 +715,8 @@ textarea { resize: vertical; min-height: 120px; }
   z-index: 100;
 }
 .toast.show { transform: translateY(0); opacity: 1; }
+
+.essay-body { font-size: 1.05rem; line-height: 1.75; margin-top: 28px; }
+.essay-body p { margin: 0 0 1.2em; }
+.essay-body ul { margin: 0 0 1.4em 1.2em; padding: 0; }
+.essay-body li { margin-bottom: 0.5em; }
