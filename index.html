@@ -205,8 +205,24 @@
         <span>Building durable companies</span>
       </div>
       <div class="hero-ctas" style="margin-top:0;">
-        <a href="mailto:sloangaon@gmail.com?subject=Inside%20the%20Tornado%20—%20Request%20a%20copy" class="btn btn-outline">Request the Book</a>
-        <a href="mailto:sloangaon@gmail.com?subject=Inside%20the%20Tornado%20—%20Sample%20chapter" class="btn btn-outline">Read Sample Chapter</a>
+        <form class="request-form" action="https://formsubmit.co/sloangaon@gmail.com" method="POST" data-ajax="true" data-success-message="Thanks — I'll be in touch about the book.">
+          <input type="hidden" name="_subject" value="Book request: Inside the Tornado — sloangaon.com">
+          <input type="hidden" name="form_name" value="Book request">
+          <input type="hidden" name="Requested" value="Inside the Tornado: copy">
+          <input type="text" name="_honey" class="hp-field" tabindex="-1" autocomplete="off">
+          <input type="text" name="Name" placeholder="Your name" required>
+          <input type="email" name="Email" placeholder="Your email" required>
+          <button type="submit" class="btn btn-outline">Request the Book →</button>
+        </form>
+        <form class="request-form" action="https://formsubmit.co/sloangaon@gmail.com" method="POST" data-ajax="true" data-success-message="Thanks — I'll send the sample chapter shortly.">
+          <input type="hidden" name="_subject" value="Book request: Inside the Tornado sample chapter — sloangaon.com">
+          <input type="hidden" name="form_name" value="Book request">
+          <input type="hidden" name="Requested" value="Inside the Tornado: sample chapter">
+          <input type="text" name="_honey" class="hp-field" tabindex="-1" autocomplete="off">
+          <input type="text" name="Name" placeholder="Your name" required>
+          <input type="email" name="Email" placeholder="Your email" required>
+          <button type="submit" class="btn btn-outline">Read Sample Chapter →</button>
+        </form>
       </div>
     </div>
   </div>
